@@ -9,3 +9,8 @@ Instead of a traditional application setup, this repository is structured entire
 3. **Explore & Review:** Other developers or visitors can easily check out my progress, review specific code snippets, or see how my skills evolve over time by simply switching between the different branches in the repository.
 
 Feel free to browse through the branches to track my daily coding journey!
+<br/>
+
+<br/>
+
+<div align="center"> <p>🚀 <strong>GrowthLab</strong> — Documenting my daily code, one branch at a time.</p> <p> <sub>Built with ❤️ by <a href="https://github.com/thnoxs">Ankit Jaiswal</a></sub> </p> </div>
